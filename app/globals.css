@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0a0f1e;
+  --surface: #111827;
+  --surface-2: #1a2235;
+  --border: #1e2d47;
+  --accent: #6366f1;
+  --accent-2: #8b5cf6;
+  --text: #e2e8f0;
+  --text-muted: #94a3b8;
+  --skill: #10b981;
+  --role: #6366f1;
+  --company: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--surface); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: #2d4060; }
+
+/* Focus ring */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* Graph canvas */
+.graph-canvas {
+  background: radial-gradient(ellipse at center, #0d1526 0%, #080d18 100%);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-ring {
+  0%   { transform: scale(0.95); opacity: 0.8; }
+  70%  { transform: scale(1.05); opacity: 0.4; }
+  100% { transform: scale(0.95); opacity: 0.8; }
+}
+.animate-fade-in { animation: fadeIn 0.3s ease forwards; }
+
+/* Category color chips */
+.chip-Language    { background: #1e3a5f; color: #60a5fa; }
+.chip-Frontend    { background: #1a3a2a; color: #34d399; }
+.chip-Backend     { background: #2d1f3f; color: #a78bfa; }
+.chip-DevOps      { background: #3b2800; color: #fbbf24; }
+.chip-Database    { background: #1f2d3d; color: #67e8f9; }
+.chip-Data\ \&\ ML { background: #2d1f1f; color: #f87171; }
+.chip-Architecture { background: #1f1f2d; color: #c4b5fd; }
+.chip-Soft\ Skills { background: #1f2d1f; color: #86efac; }
