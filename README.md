@@ -8,7 +8,7 @@ A graph database application that maps tech skills, engineering roles, and compa
 
 ## Live Demo
 
-> **[https://skillgraph.vercel.app](https://skillgraph.vercel.app)** *(deploy link goes here)*
+> **[https://skill-graph-mphu.vercel.app](https://skill-graph-mphu.vercel.app)**
 
 ---
 
